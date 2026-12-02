@@ -12,6 +12,9 @@ to break larger tasks into ordered steps. You can review the plan,
 approve proposed changes, and follow execution through either the CLI
 or Telegram.
 
+working demo video :[https://x.com/xInamul03/status/2115825305386672245?s=20]
+working demo telegram : [https://x.com/xInamul03/status/2115825311501914600?a=Qp1l-J7ciYJV17kMvf0&s=20]
+
 ## What can you do with it?
 
 - **Create new projects:** Build a project in a separate workspace
